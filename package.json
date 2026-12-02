@@ -73,7 +73,7 @@
     "vitest": "^5.1.1"
   },
   "dependencies": {
-    "terser": "^5.50.0",
+    "terser": "^5.51.4",
     "tinyglobby": "^0.2.17"
   }
 }
