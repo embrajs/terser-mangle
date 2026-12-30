@@ -2,7 +2,7 @@
 
 [![Build Status](https://github.com/embrajs/terser-mangle/actions/workflows/build.yml/badge.svg)](https://github.com/embrajs/terser-mangle/actions/workflows/build.yml)
 [![NPM Version](https://img.shields.io/npm/v/@embra/terser-mangle.svg)](https://www.npmjs.com/package/@embra/terser-mangle)
-[![Coverage Status](https://embrajs.github.io/terser-mangle/coverage-badges/@embra/terser-mangle.svg)](https://embrajs.github.io/terser-mangle/coverage/)
+[![Coverage Status](https://embra.js.org/terser-mangle/coverage-badges/@embra/terser-mangle.svg)](https://embra.js.org/terser-mangle/coverage/)
 
 Deterministic property mangling for JavaScript build output. Each consuming project owns a flat, committable
 `mangle-cache.json` so property names remain stable across builds.
